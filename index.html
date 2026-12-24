@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Botão de confete</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button id="botao" type="button" aria-label="Soltar confete"></button>
+    <aside id="painel">
+      <div id="cadastro">
+        <input id="nome" maxlength="15" placeholder="Nome de usuário" />
+        <button id="entrar" type="button">Entrar</button>
+        <p id="aviso"></p>
+      </div>
+      <p id="eu"></p>
+      <h2>Top 20</h2>
+      <ol id="lista"></ol>
+    </aside>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="rank.js"></script>
+  </body>
+</html>
